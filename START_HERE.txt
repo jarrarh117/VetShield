@@ -1,0 +1,121 @@
+╔══════════════════════════════════════════════════════════════╗
+║                  VETSHIELD AI - QUICK START                  ║
+║              Veterinary Triage System v1.0.0                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 PREREQUISITES:
+─────────────────
+✓ Python 3.10+ installed
+✓ Node.js 18+ installed
+✓ Firebase account created
+✓ Gemini API key obtained
+
+
+🚀 FIRST TIME SETUP:
+────────────────────
+
+1. Install Python Dependencies:
+   pip install -r api/requirements.txt --target=D:\Jarrar\Vet\python_libs
+
+2. Install Frontend Dependencies:
+   cd Website
+   npm install
+
+3. Configure Environment:
+   - Edit Website/.env.local
+   - Add Firebase credentials
+   - Add Gemini API key
+
+
+▶️ RUNNING THE APPLICATION:
+───────────────────────────
+
+EASIEST WAY (Recommended):
+   Double-click: start_vetshield.bat
+
+OR MANUALLY:
+   Terminal 1: start_api.bat
+   Terminal 2: start_frontend.bat
+
+
+🌐 ACCESS:
+──────────
+Frontend: http://localhost:5173
+Backend:  http://localhost:8000
+Health:   http://localhost:8000/health
+
+
+✨ KEY FEATURES:
+────────────────
+• AI-powered diagnosis with 3-model pipeline
+• Advanced options (duration, severity, weight)
+• Symptom validation with Gemini AI
+• Real-time analytics and insights
+• Export diagnosis history
+• Rate limiting & security
+
+
+📊 SYSTEM STATUS:
+─────────────────
+✅ Enhanced Model 2 (18 features)
+✅ Symptom validation (3-layer hybrid)
+✅ Rate limiting (10 req/min)
+✅ Error logging & monitoring
+✅ Retry logic (3 attempts)
+✅ Export functionality
+
+
+🔧 TROUBLESHOOTING:
+───────────────────
+
+API Won't Start:
+  → Check PYTHONPATH is set
+  → Verify models in vetshield_3model/
+  → Check port 8000 is free
+
+Frontend Won't Connect:
+  → Verify API is running
+  → Check VITE_API_URL in .env.local
+  → Restart after .env changes
+
+Rate Limit Errors:
+  → Wait 1 minute between batches
+  → Limit is 10 requests/minute
+
+Symptom Validation Fails:
+  → Check VITE_GEMINI_API_KEY
+  → Verify API key is valid
+
+
+📚 DOCUMENTATION:
+─────────────────
+Full documentation: README.md
+Complete guide: COMPLETE_GUIDE.txt
+Firebase setup: FIREBASE_SETUP.txt
+
+
+🎯 QUICK TEST:
+──────────────
+1. Start both servers
+2. Open http://localhost:5173
+3. Sign in with Google or Email
+4. Go to Diagnosis page
+5. Enter symptoms: "my cat is vomiting"
+6. Click "Show Advanced Options"
+7. Adjust severity slider
+8. Click "Analyze Symptoms"
+9. View results in <2 seconds
+
+
+💡 TIPS:
+────────
+• Use advanced options for better accuracy
+• Export history regularly for records
+• Check API status indicator (top right)
+• Dark mode is permanent (optimized)
+• All data syncs in real-time
+
+
+═══════════════════════════════════════════════════════════════
+                    READY TO GO! 🚀
+═══════════════════════════════════════════════════════════════
